@@ -1,0 +1,12 @@
+{
+  "appId": "kr.toeichelper.app",
+  "appName": "토익 단어장",
+  "webDir": "www",
+  "backgroundColor": "#4fb3e8",
+  "plugins": {
+    "SystemBars": {
+      "style": "DEFAULT",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
