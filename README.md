@@ -30,3 +30,14 @@ keystore/debug.keystore  APK 서명 키 (업데이트해도 같은 앱으로 인
 예전 목록 1000개 중 488개는 그대로 두고, 512개를 토익 빈출 단어로 바꿨습니다.
 바꾼 것: 토익에 거의 안 나오는 어려운 시험용 단어(abjure, aegis, apostasy 등), IT·무역 전문 용어(webhook, schema, demurrage, incoterms 등),
 같은 단어의 파생형 중복(endorse/endorsement/endorser 등), 이름이 깨진 항목(oversee-role, layover-stay 등).
+
+### 공개 빈출 목록과 대조 (2026-12-14)
+
+1000개를 아래 공개 목록과 맞춰 보고, 어느 목록에도 없는 141개를 목록에 있는 단어로 바꿨습니다. 주제와 주제별 개수는 그대로입니다.
+
+- TOEIC Service List 1.2 (토익 교재 150만 단어에서 뽑은 1,250개) — https://www.newgeneralservicelist.com/toeic-service-list
+- New General Service List 1.2 (2,809개, TSL과 합치면 토익 지문의 약 98.5%) — https://www.newgeneralservicelist.com/new-general-service-list
+- Pass the TOEIC Test 단어 목록 (약 1,000개)
+- 600 Essential Words for the TOEIC (vocabulary.com 공개 목록, 407개 수록)
+
+결과: 단어 889개는 모두 목록에 있거나(878개) 목록 단어의 파생형(11개: exporter, findings 등)이고, 숙어 111개는 핵심 단어가 모두 목록에 있습니다.
